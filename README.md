@@ -29,7 +29,7 @@ A complete collection of 15 Machine Learning lab experiments implemented in **Py
 
 | Notebook | Link |
 |---|---|
-| Experiments 1–10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/ML_Lab_Practicals.ipynb) |
+| Experiments 1–10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/rudranshbhargava36-jpg/AI-ML-PRACTICALS/blob/main/ML_Lab_Practicals.ipynb) |
 | Experiments 11–15 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/ML_Lab_Practicals_11_to_15.ipynb) |
 
 ---
